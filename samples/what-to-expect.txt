@@ -1,0 +1,23 @@
+Test invoices
+
+The Test Laboratory runs these without touching your real records. Uploading them books them for real, so uploading one twice gives a duplicate.
+The scans, 07 and 12 need a Gemini key.
+
+File | Expected | What it shows
+01-clean-match.pdf | Approved | Clean match
+02-split-po-overbilled.pdf | On hold | Third part-bill goes over the PO
+17-one-bill-two-pos.pdf | Approved | One invoice for two POs
+03-same-bill-new-number.pdf | On hold | Same bill, new invoice number
+04-no-po-tax-inside.pdf | Approved | No PO, tax hidden in the total
+05-bank-details-changed.pdf | On hold | Everything matches except the bank account
+06-price-raised.pdf | On hold | Price is higher than agreed
+07-missing-number.pdf | On hold | No invoice number
+08-blocked-vendor.pdf | Rejected | Vendor is blocked
+09-exact-duplicate.pdf | Rejected | Exact duplicate
+10-monthly-repeat.pdf | Approved | Same amount every month, and that is fine
+11-us-dollars.pdf | Approved | US invoice in dollars
+12-german-euros.pdf | Approved | German invoice in euros
+13-early-payment.pdf | On hold | 2% off for paying early
+14-phone-photo.pdf | Approved | Photo taken on a phone
+15-already-overdue.pdf | Approved | Arrived late and already overdue
+16-email-demo.pdf | Approved | The one to email

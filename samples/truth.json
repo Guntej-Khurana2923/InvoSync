@@ -1,0 +1,383 @@
+{
+ "01-clean-match": {
+  "fields": {
+   "invoice_number": "SPW/2026/1187",
+   "invoice_date": "2026-12-16",
+   "po_number": "PO-4101",
+   "currency": "INR",
+   "vendor_tax_id": "27AALFS7314M1ZN",
+   "subtotal": 172400.0,
+   "total": 203432.0,
+   "bank_account": "50200047118263",
+   "line_items": [
+    {
+     "qty": 2000.0,
+     "rate": 62.0,
+     "amount": 124000.0
+    },
+    {
+     "qty": 40.0,
+     "rate": 850.0,
+     "amount": 34000.0
+    },
+    {
+     "qty": 300.0,
+     "rate": 48.0,
+     "amount": 14400.0
+    }
+   ],
+   "tax": 31032.0
+  }
+ },
+ "02-split-po-overbilled": {
+  "fields": {
+   "invoice_number": "KPC/2703",
+   "invoice_date": "2026-12-19",
+   "po_number": "PO-4107",
+   "currency": "INR",
+   "vendor_tax_id": "33AAGCK2057P1Z9",
+   "subtotal": 123000.0,
+   "total": 145140.0,
+   "bank_account": "112805001934",
+   "line_items": [
+    {
+     "qty": 300.0,
+     "rate": 410.0,
+     "amount": 123000.0
+    }
+   ],
+   "tax": 22140.0
+  }
+ },
+ "03-same-bill-new-number": {
+  "fields": {
+   "invoice_number": "OIS-2319",
+   "invoice_date": "2026-12-21",
+   "po_number": "PO-4112",
+   "currency": "INR",
+   "vendor_tax_id": "24AAHFO3395D1ZB",
+   "subtotal": 105400.0,
+   "total": 124372.0,
+   "bank_account": "03412560001877",
+   "line_items": [
+    {
+     "qty": 400.0,
+     "rate": 145.0,
+     "amount": 58000.0
+    },
+    {
+     "qty": 12.0,
+     "rate": 3950.0,
+     "amount": 47400.0
+    }
+   ],
+   "tax": 18972.0
+  }
+ },
+ "04-no-po-tax-inside": {
+  "fields": {
+   "invoice_number": "MFL-1187",
+   "invoice_date": "2026-12-18",
+   "po_number": null,
+   "currency": "INR",
+   "vendor_tax_id": "29ABKFM6642R1Z9",
+   "total": 90860.0,
+   "bank_account": "39028841756",
+   "line_items": [
+    {
+     "qty": 2.0,
+     "rate": 45430.0,
+     "amount": 90860.0
+    }
+   ]
+  }
+ },
+ "05-bank-details-changed": {
+  "fields": {
+   "invoice_number": "VE-0932",
+   "invoice_date": "2026-12-22",
+   "po_number": "PO-4125",
+   "currency": "INR",
+   "vendor_tax_id": "33AAJFV8126H1Z0",
+   "subtotal": 177000.0,
+   "total": 208860.0,
+   "bank_account": "77120100045821",
+   "line_items": [
+    {
+     "qty": 150.0,
+     "rate": 1180.0,
+     "amount": 177000.0
+    }
+   ],
+   "tax": 31860.0
+  }
+ },
+ "06-price-raised": {
+  "fields": {
+   "invoice_number": "DSC/1115",
+   "invoice_date": "2026-12-26",
+   "po_number": "PO-4134",
+   "currency": "INR",
+   "vendor_tax_id": "36AAGCD7718K1ZA",
+   "subtotal": 129150.0,
+   "total": 152397.0,
+   "bank_account": "50200061904471",
+   "line_items": [
+    {
+     "qty": 30.0,
+     "rate": 4305.0,
+     "amount": 129150.0
+    }
+   ],
+   "tax": 23247.0
+  }
+ },
+ "07-missing-number": {
+  "fields": {
+   "invoice_number": null,
+   "invoice_date": "2026-12-20",
+   "po_number": "PO-4132",
+   "currency": "INR",
+   "vendor_tax_id": "27AALFS7314M1ZN",
+   "subtotal": 42000.0,
+   "total": 49560.0,
+   "bank_account": "50200047118263",
+   "line_items": [
+    {
+     "qty": 3000.0,
+     "rate": 14.0,
+     "amount": 42000.0
+    }
+   ],
+   "tax": 7560.0
+  }
+ },
+ "08-blocked-vendor": {
+  "fields": {
+   "invoice_number": "COI-0774",
+   "invoice_date": "2026-12-23",
+   "po_number": null,
+   "currency": "INR",
+   "vendor_tax_id": "29AACFC4473L1Z4",
+   "subtotal": 89400.0,
+   "total": 105492.0,
+   "bank_account": "20147755310",
+   "line_items": [
+    {
+     "qty": 12.0,
+     "rate": 7450.0,
+     "amount": 89400.0
+    }
+   ],
+   "tax": 16092.0
+  }
+ },
+ "09-exact-duplicate": {
+  "fields": {
+   "invoice_number": "OIS-2291",
+   "invoice_date": "2026-12-02",
+   "po_number": "PO-4112",
+   "currency": "INR",
+   "vendor_tax_id": "24AAHFO3395D1ZB",
+   "subtotal": 105400.0,
+   "total": 124372.0,
+   "bank_account": "03412560001877",
+   "line_items": [
+    {
+     "qty": 400.0,
+     "rate": 145.0,
+     "amount": 58000.0
+    },
+    {
+     "qty": 12.0,
+     "rate": 3950.0,
+     "amount": 47400.0
+    }
+   ],
+   "tax": 18972.0
+  }
+ },
+ "10-monthly-repeat": {
+  "fields": {
+   "invoice_number": "BFS/26-27/0511",
+   "invoice_date": "2026-12-28",
+   "po_number": "PO-4098",
+   "currency": "INR",
+   "vendor_tax_id": "29AATFB9180C1Z1",
+   "subtotal": 86000.0,
+   "total": 101480.0,
+   "bank_account": "918020047713560",
+   "line_items": [
+    {
+     "qty": 1.0,
+     "rate": 86000.0,
+     "amount": 86000.0
+    }
+   ],
+   "tax": 15480.0
+  }
+ },
+ "11-us-dollars": {
+  "fields": {
+   "invoice_number": "CFC-20418",
+   "invoice_date": "2026-12-29",
+   "po_number": "PO-4141",
+   "currency": "USD",
+   "vendor_tax_id": "42-5550184",
+   "subtotal": 2500.0,
+   "total": 2500.0,
+   "bank_account": "9000018842",
+   "line_items": [
+    {
+     "qty": 10.0,
+     "rate": 220.0,
+     "amount": 2200.0
+    },
+    {
+     "qty": 10.0,
+     "rate": 30.0,
+     "amount": 300.0
+    }
+   ]
+  }
+ },
+ "12-german-euros": {
+  "fields": {
+   "invoice_number": "RM-2026-0418",
+   "invoice_date": "2026-12-12",
+   "po_number": "PO-4140",
+   "currency": "EUR",
+   "vendor_tax_id": "DE999999999",
+   "subtotal": 1965.0,
+   "total": 1965.0,
+   "bank_account": "DE89370400440532013000",
+   "line_items": [
+    {
+     "qty": 12.0,
+     "rate": 145.5,
+     "amount": 1746.0
+    },
+    {
+     "qty": 12.0,
+     "rate": 18.25,
+     "amount": 219.0
+    }
+   ]
+  }
+ },
+ "13-early-payment": {
+  "fields": {
+   "invoice_number": "VE-0960",
+   "invoice_date": "2026-12-30",
+   "po_number": "PO-4136",
+   "currency": "INR",
+   "vendor_tax_id": "33AAJFV8126H1Z0",
+   "subtotal": 423728.81,
+   "total": 500000.0,
+   "bank_account": "601205019944",
+   "line_items": [
+    {
+     "qty": 1.0,
+     "rate": 423728.81,
+     "amount": 423728.81
+    }
+   ],
+   "tax": 76271.19
+  }
+ },
+ "14-phone-photo": {
+  "fields": {
+   "invoice_number": "DSC/1122",
+   "invoice_date": "2026-12-26",
+   "po_number": "PO-4126",
+   "currency": "INR",
+   "vendor_tax_id": "36AAGCD7718K1ZA",
+   "subtotal": 96000.0,
+   "total": 113280.0,
+   "bank_account": "50200061904471",
+   "line_items": [
+    {
+     "qty": 300.0,
+     "rate": 320.0,
+     "amount": 96000.0
+    }
+   ],
+   "tax": 17280.0
+  }
+ },
+ "15-already-overdue": {
+  "fields": {
+   "invoice_number": "PF/2391",
+   "invoice_date": "2026-11-10",
+   "po_number": "PO-4127",
+   "currency": "INR",
+   "vendor_tax_id": "32AAKFP2286N1ZT",
+   "subtotal": 40000.0,
+   "total": 47200.0,
+   "bank_account": "14870200003915",
+   "line_items": [
+    {
+     "qty": 8000.0,
+     "rate": 3.4,
+     "amount": 27200.0
+    },
+    {
+     "qty": 8000.0,
+     "rate": 1.6,
+     "amount": 12800.0
+    }
+   ],
+   "tax": 7200.0
+  }
+ },
+ "16-email-demo": {
+  "fields": {
+   "invoice_number": "CSG-771",
+   "invoice_date": "2026-12-29",
+   "po_number": "PO-4128",
+   "currency": "INR",
+   "vendor_tax_id": "29ABDFC9034T1ZM",
+   "subtotal": 111400.0,
+   "total": 131452.0,
+   "bank_account": "0721101015528",
+   "line_items": [
+    {
+     "qty": 60.0,
+     "rate": 1650.0,
+     "amount": 99000.0
+    },
+    {
+     "qty": 40.0,
+     "rate": 310.0,
+     "amount": 12400.0
+    }
+   ],
+   "tax": 20052.0
+  }
+ },
+ "17-one-bill-two-pos": {
+  "fields": {
+   "invoice_number": "DSC/1130",
+   "invoice_date": "2026-12-28",
+   "po_number": "PO-4126, PO-4135",
+   "currency": "INR",
+   "vendor_tax_id": "36AAGCD7718K1ZA",
+   "subtotal": 102000.0,
+   "total": 120360.0,
+   "bank_account": "50200061904471",
+   "line_items": [
+    {
+     "qty": 200.0,
+     "rate": 320.0,
+     "amount": 64000.0
+    },
+    {
+     "qty": 400.0,
+     "rate": 95.0,
+     "amount": 38000.0
+    }
+   ],
+   "tax": 18360.0
+  }
+ }
+}

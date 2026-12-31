@@ -1,0 +1,493 @@
+key|en|de|fr|es|nl
+overview|Overview|Übersicht|Vue d'ensemble|Resumen|Overzicht
+process|Process invoices|Rechnungen verarbeiten|Traiter des factures|Procesar facturas|Facturen verwerken
+inbox|Invoices from email|Rechnungen aus E-Mails|Factures reçues par e-mail|Facturas por correo|Facturen uit e-mail
+register|Invoice register|Rechnungsregister|Registre des factures|Registro de facturas|Factuurregister
+exceptions|On hold|Zurückgestellt|En attente|En espera|In de wacht
+pos|Purchase orders|Bestellungen|Bons de commande|Órdenes de compra|Inkooporders
+vendors|Vendors|Lieferanten|Fournisseurs|Proveedores|Leveranciers
+messages|Emails|E-Mails|E-mails|Correos|E-mails
+ageing|AP ageing|Fälligkeitsanalyse|Balance âgée|Antigüedad de saldos|Ouderdomsanalyse
+upcoming|Upcoming payments|Anstehende Zahlungen|Paiements à venir|Próximos pagos|Komende betalingen
+early|Early payment opportunities|Skonto-Chancen|Escomptes possibles|Descuentos por pronto pago|Betalingskortingen
+settings|Settings|Einstellungen|Réglages|Ajustes|Instellingen
+policy|Policy centre|Regelwerk|Centre des règles|Centro de políticas|Beleidscentrum
+audit|Audit trail|Prüfprotokoll|Piste d'audit|Registro de auditoría|Audittrail
+lab|Test laboratory|Testlabor|Laboratoire de test|Laboratorio de pruebas|Testlaboratorium
+g_work|Workspace|Arbeitsbereich|Espace de travail|Área de trabajo|Werkruimte
+g_pay|Payment intelligence|Zahlungen|Paiements|Pagos|Betalingen
+g_admin|Administration|Verwaltung|Administration|Administración|Beheer
+signin|Sign in|Anmelden|Se connecter|Iniciar sesión|Inloggen
+signout|Switch role|Rolle wechseln|Changer de rôle|Cambiar de perfil|Van rol wisselen
+signin_intro|This is a demo. All data here is invented.|Dies ist eine Demo. Alle Daten sind erfunden.|Ceci est une démonstration. Toutes les données sont fictives.|Esto es una demostración. Todos los datos son ficticios.|Dit is een demo. Alle gegevens zijn verzonnen.
+own_account|Use your own account|Eigenes Konto verwenden|Utiliser votre compte|Usar su cuenta|Eigen account gebruiken
+needs_pw|Needs a password|Passwort nötig|Mot de passe requis|Requiere contraseña|Wachtwoord nodig
+not_ready|Not switched on|Nicht aktiviert|Non activé|No activado|Niet ingeschakeld
+email|Email|E-Mail|E-mail|Correo|E-mail
+password|Password|Passwort|Mot de passe|Contraseña|Wachtwoord
+r_analyst|AP analyst|Sachbearbeitung|Comptable fournisseurs|Analista de cuentas|Crediteurenmedewerker
+r_manager|Finance manager|Finanzleitung|Responsable financier|Gerente de finanzas|Financieel manager
+r_admin|Administrator|Administrator|Administrateur|Administrador|Beheerder
+r_analyst_d|Upload invoices, see what is wrong, and ask the manager for changes|Rechnungen hochladen, Probleme sehen, Änderungen beantragen|Importer des factures, voir les problèmes, demander des changements|Subir facturas, ver problemas y pedir cambios al gerente|Facturen uploaden, problemen zien en wijzigingen aanvragen
+r_manager_d|Approves what the analyst asks for|Genehmigt Anträge der Sachbearbeitung|Approuve les demandes du comptable|Aprueba lo que pide el analista|Keurt aanvragen van de medewerker goed
+r_admin_d|Can do everything, including the rules|Darf alles, auch die Regeln ändern|Peut tout faire, y compris les règles|Puede hacer todo, también las reglas|Mag alles, ook de regels
+approved|Approved|Freigegeben|Approuvée|Aprobada|Goedgekeurd
+hold|On hold|Zurückgestellt|En attente|En espera|In de wacht
+rejected|Rejected|Abgelehnt|Rejetée|Rechazada|Afgewezen
+error|Could not finish|Abgebrochen|Échec du traitement|No se pudo terminar|Niet voltooid
+queued|Waiting|Wartet|En file d'attente|En cola|Wacht
+running|Running|Läuft|En cours|En curso|Bezig
+pass|Passed|Bestanden|Validé|Superado|Geslaagd
+failed|Failed|Fehlgeschlagen|Échec|Fallido|Mislukt
+note|Note|Hinweis|Remarque|Nota|Opmerking
+skipped|Skipped|Übersprungen|Ignoré|Omitido|Overgeslagen
+s_open|Open the file|Datei öffnen|Ouvrir le fichier|Abrir el archivo|Bestand openen
+s_read|Read the details|Daten auslesen|Lire les données|Leer los datos|Gegevens lezen
+s_document|Check it is complete and adds up|Vollständigkeit und Summen prüfen|Vérifier l'exhaustivité et les totaux|Comprobar datos y sumas|Volledigheid en optelling controleren
+s_vendor|Check the vendor, bank account and tax|Lieferant, Bankkonto und Steuer prüfen|Vérifier fournisseur, compte et taxes|Comprobar proveedor, cuenta e impuestos|Leverancier, rekening en btw controleren
+s_duplicates|Look for duplicates|Duplikate suchen|Rechercher les doublons|Buscar duplicados|Dubbele facturen zoeken
+s_po|Find the purchase order|Bestellung finden|Trouver le bon de commande|Buscar la orden de compra|Inkooporder zoeken
+s_compare|Compare quantity and price|Menge und Preis vergleichen|Comparer quantité et prix|Comparar cantidad y precio|Aantal en prijs vergelijken
+s_terms|Check payment terms and currency|Zahlungsziel und Währung prüfen|Vérifier conditions et devise|Comprobar plazo y moneda|Betaaltermijn en valuta controleren
+s_decide|Decide|Entscheiden|Décider|Decidir|Beslissen
+c_approved|Approved for payment|Zur Zahlung freigegeben|Approuvée pour paiement|Aprobada para pago|Goedgekeurd voor betaling
+c_vendor_blocked|Vendor is blocked|Lieferant ist gesperrt|Fournisseur bloqué|Proveedor bloqueado|Leverancier is geblokkeerd
+c_duplicate|Already in the system|Bereits im System|Déjà enregistrée|Ya está en el sistema|Staat al in het systeem
+c_missing|Missing key details|Wichtige Angaben fehlen|Informations essentielles manquantes|Faltan datos esenciales|Belangrijke gegevens ontbreken
+c_currency|Currency is not accepted|Währung nicht zugelassen|Devise non acceptée|Moneda no aceptada|Valuta niet toegestaan
+c_bank_changed|Bank account does not match our records|Bankkonto weicht ab|Compte bancaire différent de nos données|La cuenta bancaria no coincide|Bankrekening wijkt af
+c_gstin_mismatch|Tax number does not match our records|Steuernummer weicht ab|Numéro fiscal différent|El número fiscal no coincide|Belastingnummer wijkt af
+c_near_duplicate|Looks like a bill we already have|Mögliches Duplikat|Doublon probable|Parece una factura ya recibida|Lijkt op een bestaande factuur
+c_unknown_vendor|Vendor is not on the list|Lieferant unbekannt|Fournisseur inconnu|Proveedor desconocido|Leverancier onbekend
+c_wrong_buyer|Addressed to another company|An andere Firma adressiert|Adressée à une autre société|Dirigida a otra empresa|Gericht aan ander bedrijf
+c_unverified|Some details need checking by eye|Angaben manuell prüfen|Données à vérifier à l'œil|Datos por verificar a mano|Gegevens handmatig controleren
+c_cross_currency|Currency differs from the PO|Währung weicht von Bestellung ab|Devise différente du bon de commande|La moneda difiere de la orden|Valuta wijkt af van de order
+c_vendor_currency|Vendor does not bill in this currency|Währung beim Lieferanten nicht hinterlegt|Devise non prévue pour ce fournisseur|Moneda no prevista para el proveedor|Valuta niet bekend bij leverancier
+c_over_po|Bills more than the PO has left|Mehr berechnet als bestellt|Dépasse le solde de la commande|Factura más de lo pendiente|Meer gefactureerd dan resteert
+c_price|Price is higher than agreed|Preis höher als vereinbart|Prix supérieur à l'accord|Precio mayor al acordado|Prijs hoger dan afgesproken
+c_not_on_po|Item was not ordered|Artikel nicht bestellt|Article non commandé|Artículo no pedido|Artikel niet besteld
+c_po_unclear|Purchase order is unclear|Bestellung unklar|Commande incertaine|Orden de compra poco clara|Inkooporder onduidelijk
+c_po_none|No purchase order|Keine Bestellung|Aucun bon de commande|Sin orden de compra|Geen inkooporder
+c_po_unknown|PO number does not exist|Bestellnummer existiert nicht|Numéro de commande inexistant|El número de orden no existe|Ordernummer bestaat niet
+c_po_closed|PO is closed|Bestellung geschlossen|Commande clôturée|Orden cerrada|Order is gesloten
+c_po_other_vendor|PO belongs to another vendor|Bestellung eines anderen Lieferanten|Commande d'un autre fournisseur|La orden es de otro proveedor|Order van andere leverancier
+c_sum|The numbers do not add up|Beträge stimmen nicht|Les montants ne concordent pas|Las cifras no cuadran|Bedragen kloppen niet
+c_no_lines|Line items could not be read|Positionen nicht lesbar|Lignes illisibles|No se leyeron las líneas|Regels niet leesbaar
+c_future|Dated in the future|Datum in der Zukunft|Date future|Fecha futura|Datum in de toekomst
+c_tax_type|Wrong type or rate of tax|Falsche Steuerart|Taxe incorrecte|Impuesto incorrecto|Onjuiste belasting
+c_tax_unsupported|Tax needs a person to check|Steuer manuell prüfen|Taxe à vérifier manuellement|Impuesto por revisar|Belasting handmatig controleren
+c_terms_conflict|Payment terms differ from the agreement|Zahlungsziel weicht ab|Conditions de paiement différentes|El plazo difiere del acuerdo|Betaaltermijn wijkt af
+c_fx_missing|No usable exchange rate|Kein gültiger Wechselkurs|Aucun taux de change utilisable|Sin tipo de cambio válido|Geen bruikbare wisselkoers
+c_limit|Over the automatic approval limit|Über der Freigabegrenze|Au-dessus du seuil automatique|Supera el límite automático|Boven de goedkeuringsgrens
+invoice|Invoice|Rechnung|Facture|Factura|Factuur
+vendor|Vendor|Lieferant|Fournisseur|Proveedor|Leverancier
+date|Date|Datum|Date|Fecha|Datum
+total|Total|Gesamt|Total|Total|Totaal
+amount|Amount|Betrag|Montant|Importe|Bedrag
+status|Status|Status|Statut|Estado|Status
+due|Due|Fällig|Échéance|Vence|Vervalt
+payment|Payment|Zahlung|Paiement|Pago|Betaling
+source|Source|Quelle|Source|Origen|Bron
+received|Received|Eingegangen|Reçue|Recibida|Ontvangen
+currency|Currency|Währung|Devise|Moneda|Valuta
+reason|Reason|Grund|Motif|Motivo|Reden
+search|Search|Suchen|Rechercher|Buscar|Zoeken
+all|All|Alle|Tous|Todos|Alle
+from|From|Von|Du|Desde|Van
+to|To|Bis|Au|Hasta|Tot
+clear|Clear|Zurücksetzen|Effacer|Limpiar|Wissen
+none|Nothing here yet.|Noch keine Einträge.|Rien pour l'instant.|Aún no hay nada.|Nog niets.
+no_match|Nothing matches these filters.|Keine Treffer.|Aucun résultat.|Nada coincide con los filtros.|Geen resultaten.
+save|Save|Speichern|Enregistrer|Guardar|Opslaan
+cancel|Cancel|Abbrechen|Annuler|Cancelar|Annuleren
+add|Add|Hinzufügen|Ajouter|Añadir|Toevoegen
+edit|Edit|Bearbeiten|Modifier|Editar|Bewerken
+open|Open|Öffnen|Ouvrir|Abrir|Openen
+csv|Download CSV|CSV herunterladen|Télécharger CSV|Descargar CSV|CSV downloaden
+upload|Upload PDFs|PDFs hochladen|Importer des PDF|Subir PDF|PDF's uploaden
+drop|Drop invoice PDFs here, or choose files|PDF-Rechnungen hier ablegen oder auswählen|Déposez des factures PDF ici ou choisissez des fichiers|Suelte facturas PDF aquí o elija archivos|Sleep PDF-facturen hierheen of kies bestanden
+drop_d|One file opens the live view. Several run one after another.|Eine Datei öffnet die Live-Ansicht. Mehrere laufen nacheinander.|Un fichier ouvre la vue en direct. Plusieurs sont traités l'un après l'autre.|Un archivo abre la vista en vivo. Varios se procesan uno tras otro.|Eén bestand opent de liveweergave. Meerdere worden na elkaar verwerkt.
+latest|Latest invoices|Neueste Rechnungen|Dernières factures|Últimas facturas|Nieuwste facturen
+k_total|Processed|Verarbeitet|Traitées|Procesadas|Verwerkt
+k_approved_value|Approved value|Freigegebener Wert|Valeur approuvée|Valor aprobado|Goedgekeurde waarde
+k_waiting|Waiting for review|Wartet auf Prüfung|En attente de revue|Pendiente de revisión|Wacht op beoordeling
+k_dup|Duplicate value found|Erkannte Duplikate|Doublons détectés|Duplicados detectados|Gevonden dubbele waarde
+k_excess|Excess billing found|Erkannte Mehrberechnung|Surfacturation détectée|Exceso facturado detectado|Gevonden overfacturering
+k_avg|Average time|Durchschnittszeit|Temps moyen|Tiempo medio|Gemiddelde tijd
+k_ai|Read with AI|Mit KI gelesen|Lues par IA|Leídas con IA|Gelezen met AI
+k_email|From email|Per E-Mail|Par e-mail|Por correo|Via e-mail
+k_out|Approved and unpaid|Freigegeben, unbezahlt|Approuvé, impayé|Aprobado sin pagar|Goedgekeurd, onbetaald
+k_due7|Due in 7 days|In 7 Tagen fällig|À payer sous 7 jours|Vence en 7 días|Binnen 7 dagen
+k_due30|Due in 30 days|In 30 Tagen fällig|À payer sous 30 jours|Vence en 30 días|Binnen 30 dagen
+k_overdue|Overdue|Überfällig|En retard|Vencido|Te laat
+k_possible|Discounts available|Verfügbares Skonto|Escomptes disponibles|Descuentos disponibles|Beschikbare korting
+k_captured|Discounts captured|Genutztes Skonto|Escomptes obtenus|Descuentos obtenidos|Benutte korting
+found_note|Found by the checks. This is not money saved.|Von den Prüfungen erkannt, keine Einsparung.|Détecté par les contrôles, pas une économie réalisée.|Detectado por los controles, no es un ahorro real.|Gevonden door controles, geen echte besparing.
+by_kind|Exceptions by type|Klärungsfälle nach Art|Exceptions par type|Excepciones por tipo|Uitzonderingen per type
+activity|Recent activity|Letzte Aktivitäten|Activité récente|Actividad reciente|Recente activiteit
+live|What it did|Ablauf|Déroulement|Qué hizo|Wat er gebeurde
+next|What happens next|Nächste Schritte|Et ensuite|Qué sigue|Wat nu
+also|Also noticed|Außerdem aufgefallen|Également relevé|También detectado|Ook opgemerkt
+your_call|Your decision|Ihre Entscheidung|Votre décision|Su decisión|Uw beslissing
+approve|Approve|Freigeben|Approuver|Aprobar|Goedkeuren
+reject|Reject|Ablehnen|Rejeter|Rechazar|Afwijzen
+correct|Correct details|Daten korrigieren|Corriger les données|Corregir datos|Gegevens corrigeren
+again|Check again|Erneut prüfen|Vérifier à nouveau|Comprobar de nuevo|Opnieuw controleren
+assign|Assign|Zuweisen|Attribuer|Asignar|Toewijzen
+assigned|Assigned to|Zugewiesen an|Attribuée à|Asignada a|Toegewezen aan
+nobody|Nobody|Niemand|Personne|Nadie|Niemand
+no_approve|This cannot be approved yet because {x}.|Noch keine Freigabe möglich: {x}.|Approbation impossible pour l'instant : {x}.|Aún no se puede aprobar: {x}.|Kan nog niet worden goedgekeurd: {x}.
+compare|PO and invoice side by side|Bestellung und Rechnung im Vergleich|Commande et facture côte à côte|Orden y factura lado a lado|Order en factuur naast elkaar
+item|Item|Artikel|Article|Artículo|Artikel
+ordered|Ordered|Bestellt|Commandé|Pedido|Besteld
+billed_before|Billed before|Bereits berechnet|Déjà facturé|Ya facturado|Eerder gefactureerd
+left|Left|Offen|Restant|Pendiente|Resterend
+this_invoice|This invoice|Diese Rechnung|Cette facture|Esta factura|Deze factuur
+po_price|PO price|Bestellpreis|Prix commande|Precio orden|Orderprijs
+inv_price|Invoice price|Rechnungspreis|Prix facturé|Precio factura|Factuurprijs
+diff|Difference|Abweichung|Écart|Diferencia|Verschil
+details|Details read from the invoice|Ausgelesene Daten|Données lues|Datos leídos|Gelezen gegevens
+not_printed|Not on the invoice|Nicht angegeben|Absent de la facture|No figura en la factura|Niet op de factuur
+report|How it was read|Leseprotokoll|Rapport de lecture|Informe de lectura|Leesrapport
+rp_digital|Normal PDF with text|Digitales PDF mit Text|PDF numérique avec texte|PDF digital con texto|Digitale PDF met tekst
+rp_scan|Scan, picture only|Scan, nur Bild|Numérisation, image seule|Escaneo, solo imagen|Scan, alleen beeld
+rp_built_in|Built-in reader, no AI|Integrierter Leser, ohne KI|Lecteur intégré, sans IA|Lector integrado, sin IA|Ingebouwde lezer, geen AI
+rp_ai|AI reader, checked against the page text|KI-Leser, mit Seitentext geprüft|Lecteur IA, vérifié avec le texte|Lector IA, verificado con el texto|AI-lezer, gecontroleerd met de tekst
+rp_ai_twice|AI reader, read twice and compared|KI-Leser, zweimal gelesen und verglichen|Lecteur IA, deux lectures comparées|Lector IA, dos lecturas comparadas|AI-lezer, twee keer gelezen en vergeleken
+rp_type|Document|Dokument|Document|Documento|Document
+rp_method|Method|Methode|Méthode|Método|Methode
+rp_model|Model|Modell|Modèle|Modelo|Model
+rp_time|Time|Dauer|Durée|Tiempo|Tijd
+rp_verified|Confirmed|Bestätigt|Confirmées|Confirmados|Bevestigd
+rp_missing|Not found|Nicht gefunden|Introuvables|No encontrados|Niet gevonden
+rp_disagree|Not confirmed|Nicht bestätigt|Non confirmées|No confirmados|Niet bevestigd
+rp_first|First reading|Erste Lesung|Première lecture|Primera lectura|Eerste lezing
+rp_second|Second reading|Zweite Lesung|Seconde lecture|Segunda lectura|Tweede lezing
+rp_hint|Confirmed means the value was found again on the page, or both readings gave the same value. It is a count, not a confidence score.|Bestätigt heißt: Der Wert wurde auf der Seite wiedergefunden oder beide Lesungen stimmen überein. Es ist eine Anzahl, kein Vertrauenswert.|Confirmée signifie que la valeur a été retrouvée sur la page ou que les deux lectures concordent. C'est un décompte, pas un score.|Confirmado significa que el valor se halló de nuevo en la página o que ambas lecturas coinciden. Es un recuento, no una puntuación.|Bevestigd betekent dat de waarde op de pagina is teruggevonden of dat beide lezingen gelijk zijn. Het is een telling, geen score.
+fx|Currency conversion|Währungsumrechnung|Conversion de devise|Conversión de moneda|Valutaomrekening
+fx_rate|Rate|Kurs|Taux|Tipo|Koers
+fx_date|Rate date|Kursdatum|Date du taux|Fecha del tipo|Koersdatum
+fx_got|Fetched|Abgerufen|Récupéré|Obtenido|Opgehaald
+fx_note|A daily reference rate, saved with this invoice. It is not a live market rate and does not change later.|Täglicher Referenzkurs, mit der Rechnung gespeichert. Kein Live-Kurs, keine spätere Änderung.|Taux de référence quotidien, enregistré avec la facture. Ce n'est pas un taux de marché en direct et il ne change pas.|Tipo de referencia diario, guardado con la factura. No es un tipo de mercado en vivo ni cambia después.|Dagelijkse referentiekoers, opgeslagen bij de factuur. Geen live marktkoers en verandert later niet.
+terms|Payment terms|Zahlungsbedingungen|Conditions de paiement|Condiciones de pago|Betalingsvoorwaarden
+printed|Printed on the invoice|Auf der Rechnung|Sur la facture|En la factura|Op de factuur
+agreed_in|Agreed in|Vereinbart in|Convenu dans|Acordado en|Afgesproken in
+discount|Early payment discount|Skonto|Escompte|Descuento por pronto pago|Betalingskorting
+saves|Saves|Ersparnis|Économie|Ahorro|Besparing
+pay_by|Pay by|Zahlen bis|Payer avant le|Pagar antes de|Betaal voor
+pay_only|Pay|Zahlbetrag|À payer|A pagar|Te betalen
+yearly|Yearly cost of not taking it|Jahreskosten bei Verzicht|Coût annuel du renoncement|Coste anual de no usarlo|Jaarkosten bij niet benutten
+funding|Your funding cost|Ihre Finanzierungskosten|Votre coût de financement|Su coste de financiación|Uw financieringskosten
+worth_yes|Costs less than borrowing, so worth a look|Günstiger als Finanzierung, prüfenswert|Plus avantageux que l'emprunt, à étudier|Mejor que financiarse, vale la pena verlo|Voordeliger dan lenen, het bekijken waard
+worth_no|Your funding costs more than the discount gives|Finanzierung teurer als der Vorteil|Votre financement coûte plus que le gain|Financiarse cuesta más que el beneficio|Financiering kost meer dan het oplevert
+early_note|An indicator, not an instruction to pay. Check that the cash is available first.|Ein Hinweis, keine Zahlungsanweisung. Liquidität zuerst prüfen.|Un indicateur, pas un ordre de paiement. Vérifiez d'abord la trésorerie.|Un indicador, no una orden de pago. Compruebe antes la liquidez.|Een indicatie, geen betaalopdracht. Controleer eerst de liquiditeit.
+d_available|Available|Verfügbar|Disponible|Disponible|Beschikbaar
+d_expiring|Ends soon|Läuft bald ab|Expire bientôt|Vence pronto|Loopt af
+d_expired|Ended|Abgelaufen|Expiré|Vencido|Verlopen
+d_captured|Captured|Genutzt|Obtenu|Obtenido|Benut
+d_not_eligible|Not eligible|Nicht möglich|Non éligible|No aplicable|Niet mogelijk
+d_review|Pending review|In Prüfung|À vérifier|En revisión|In beoordeling
+p_unpaid|Unpaid|Unbezahlt|Impayée|Sin pagar|Onbetaald
+p_scheduled|Scheduled|Geplant|Planifiée|Programada|Gepland
+p_partial|Partly paid|Teilweise bezahlt|Partiellement payée|Pagada en parte|Deels betaald
+p_paid|Paid|Bezahlt|Payée|Pagada|Betaald
+p_blocked|Payment blocked|Zahlung gesperrt|Paiement bloqué|Pago bloqueado|Betaling geblokkeerd
+p_not_eligible|Not for payment|Keine Zahlung|Non payable|No pagable|Niet betaalbaar
+record_pay|Record a payment|Zahlung erfassen|Enregistrer un paiement|Registrar un pago|Betaling vastleggen
+schedule|Schedule|Einplanen|Planifier|Programar|Inplannen
+pay_note|This records a payment made in your bank. InvoSync never moves money.|Erfasst eine Zahlung Ihrer Bank. InvoSync bewegt kein Geld.|Enregistre un paiement fait par votre banque. InvoSync ne déplace jamais d'argent.|Registra un pago hecho en su banco. InvoSync nunca mueve dinero.|Legt een betaling van uw bank vast. InvoSync verplaatst nooit geld.
+reference|Bank reference|Bankreferenz|Référence bancaire|Referencia bancaria|Bankreferentie
+take_discount|Take the early payment discount|Skonto nutzen|Prendre l'escompte|Aplicar el descuento|Korting benutten
+outstanding|Still owed|Noch offen|Reste dû|Pendiente de pago|Nog open
+mail_new|Email|E-Mail|E-mail|Correo|E-mail
+subject|Subject|Betreff|Objet|Asunto|Onderwerp
+message|Message|Nachricht|Message|Mensaje|Bericht
+send|Send|Senden|Envoyer|Enviar|Versturen
+outside|This goes outside the company. Internal findings are left out.|Geht an externe Empfänger. Interne Feststellungen sind nicht enthalten.|Message externe. Les constats internes sont exclus.|Mensaje externo. No incluye hallazgos internos.|Gaat naar buiten het bedrijf. Interne bevindingen staan er niet in.
+m_manager_hold|Email the manager|Leitung anschreiben|Écrire au responsable|Escribir al gerente|Manager mailen
+m_manager_limit|Email the manager|Leitung anschreiben|Écrire au responsable|Escribir al gerente|Manager mailen
+m_procurement|Email purchasing|Einkauf anschreiben|Écrire aux achats|Escribir a compras|Inkoop mailen
+m_compliance|Email compliance|Compliance anschreiben|Écrire à la conformité|Escribir a cumplimiento|Compliance mailen
+m_finance_bank|Email finance control|Finanzkontrolle anschreiben|Écrire au contrôle financier|Escribir a control financiero|Financiële controle mailen
+m_vendor_correction|Email the vendor|Lieferanten anschreiben|Écrire au fournisseur|Escribir al proveedor|Leverancier mailen
+m_payment_due|Remind AP about the payment|An Zahlung erinnern|Rappeler le paiement|Recordar el pago|Aan betaling herinneren
+m_discount_expiring|Tell the manager about the discount|Leitung auf Skonto hinweisen|Signaler l'escompte au responsable|Avisar al gerente del descuento|Manager op korting wijzen
+history|History|Verlauf|Historique|Historial|Geschiedenis
+decided_with|Judged with policy version {x}|Geprüft mit Regelversion {x}|Jugée avec la version {x} des règles|Evaluada con la versión {x} de políticas|Beoordeeld met beleidsversie {x}
+view_pdf|Open the original PDF|Original-PDF öffnen|Ouvrir le PDF d'origine|Abrir el PDF original|Originele PDF openen
+priority|Priority|Priorität|Priorité|Prioridad|Prioriteit
+priority_d|Priority is a score up to 100: what is wrong (50), amount (20), due date (15), a discount about to end (10) and days waiting (5).|Priorität bis 100: Problem (50), Betrag (20), Fälligkeit (15), ablaufendes Skonto (10), Wartezeit (5).|Priorité sur 100 : problème (50), montant (20), échéance (15), escompte qui expire (10), attente (5).|Prioridad hasta 100: problema (50), importe (20), vencimiento (15), descuento por vencer (10) y espera (5).|Prioriteit tot 100: probleem (50), bedrag (20), vervaldatum (15), aflopende korting (10), wachttijd (5).
+waiting_days|Waiting|Wartezeit|Attente|Espera|Wachttijd
+in_days|in {x} days|in {x} Tagen|dans {x} jours|en {x} días|over {x} dagen
+days|{x} days|{x} Tage|{x} jours|{x} días|{x} dagen
+due_date|Due date|Fälligkeit|Échéance|Vencimiento|Vervaldatum
+days_over|When|Wann|Quand|Cuándo|Wanneer
+late_days|{x} days late|{x} Tage überfällig|{x} jours de retard|{x} días de retraso|{x} dagen te laat
+as_of|As of|Stand|Au|A fecha de|Per
+b_not_due|Not yet due|Noch nicht fällig|Non échu|Por vencer|Nog niet vervallen
+b_today|Due today|Heute fällig|Échu aujourd'hui|Vence hoy|Vervalt vandaag
+b_d1_30|1 to 30 days overdue|1 bis 30 Tage überfällig|1 à 30 jours de retard|1 a 30 días vencido|1 tot 30 dagen te laat
+b_d31_60|31 to 60 days overdue|31 bis 60 Tage überfällig|31 à 60 jours de retard|31 a 60 días vencido|31 tot 60 dagen te laat
+b_d61_90|61 to 90 days overdue|61 bis 90 Tage überfällig|61 à 90 jours de retard|61 a 90 días vencido|61 tot 90 dagen te laat
+b_d90|More than 90 days overdue|Mehr als 90 Tage überfällig|Plus de 90 jours de retard|Más de 90 días vencido|Meer dan 90 dagen te laat
+age_note|Approved invoices only, at the rate saved with each one. This is an operating view, not an accounting revaluation.|Nur freigegebene Rechnungen zum gespeicherten Kurs. Operative Sicht, keine Neubewertung.|Factures approuvées uniquement, au taux enregistré. Vue opérationnelle, pas une réévaluation comptable.|Solo facturas aprobadas, al tipo guardado. Vista operativa, no una revaluación contable.|Alleen goedgekeurde facturen, tegen de opgeslagen koers. Operationeel beeld, geen herwaardering.
+held_apart|On hold, counted separately|Zurückgestellt, separat gezählt|En attente, comptées à part|En espera, contadas aparte|In de wacht, apart geteld
+by_vendor|Vendor|Lieferant|Fournisseur|Proveedor|Leverancier
+new_po|New PO|Neue Bestellung|Nouvelle commande|Nueva orden|Nieuwe order
+make_test|Make a test invoice|Testrechnung erstellen|Créer une facture test|Crear factura de prueba|Testfactuur maken
+make_test_d|Change a quantity or price, download the PDF, then upload it.|Menge oder Preis ändern, PDF laden, dann hochladen.|Modifiez une quantité ou un prix, téléchargez le PDF, puis importez-le.|Cambie cantidad o precio, descargue el PDF y súbalo.|Wijzig aantal of prijs, download de PDF en upload hem.
+new_vendor|New vendor|Neuer Lieferant|Nouveau fournisseur|Nuevo proveedor|Nieuwe leverancier
+block|Block|Sperren|Bloquer|Bloquear|Blokkeren
+unblock|Unblock|Entsperren|Débloquer|Desbloquear|Deblokkeren
+blocked|Blocked|Gesperrt|Bloqué|Bloqueado|Geblokkeerd
+category|Category|Kategorie|Catégorie|Categoría|Categorie
+review_on|Review on|Prüfen am|À revoir le|Revisar el|Herzien op
+since|Since|Seit|Depuis|Desde|Sinds
+by|By|Von|Par|Por|Door
+country|Country|Land|Pays|País|Land
+tax_id|Tax number|Steuernummer|Numéro fiscal|Número fiscal|Belastingnummer
+bank|Bank account|Bankkonto|Compte bancaire|Cuenta bancaria|Bankrekening
+contact|Contact|Kontakt|Contact|Contacto|Contact
+sync|Sync now|Jetzt abrufen|Synchroniser|Sincronizar|Nu ophalen
+sync_note|Mail is collected only when you press the button, for the dates you choose. Each PDF is saved in its vendor's folder first, then checked. The same attachment is never taken twice.|E-Mails werden nur auf Knopfdruck und für die gewählten Tage abgerufen. Jedes PDF wird zuerst im Ordner des Lieferanten gespeichert und dann geprüft. Derselbe Anhang wird nie zweimal übernommen.|Les e-mails sont relevés uniquement quand vous appuyez sur le bouton, pour les dates choisies. Chaque PDF est d'abord enregistré dans le dossier du fournisseur, puis contrôlé. Une même pièce jointe n'est jamais prise deux fois.|El correo solo se recoge al pulsar el botón, para las fechas elegidas. Cada PDF se guarda primero en la carpeta del proveedor y luego se comprueba. El mismo adjunto nunca se toma dos veces.|E-mail wordt alleen opgehaald als u op de knop drukt, voor de gekozen datums. Elke pdf wordt eerst in de map van de leverancier bewaard en dan gecontroleerd. Dezelfde bijlage wordt nooit twee keer genomen.
+inbox_off|No mailbox is connected. Add GMAIL_ADDRESS and GMAIL_APP_PASSWORD to the .env file.|Kein Postfach verbunden. GMAIL_ADDRESS und GMAIL_APP_PASSWORD in .env eintragen.|Aucune boîte connectée. Ajoutez GMAIL_ADDRESS et GMAIL_APP_PASSWORD dans .env.|Ningún buzón conectado. Añada GMAIL_ADDRESS y GMAIL_APP_PASSWORD en .env.|Geen mailbox verbonden. Zet GMAIL_ADDRESS en GMAIL_APP_PASSWORD in .env.
+connected|Connected|Verbunden|Connecté|Conectado|Verbonden
+not_connected|Not connected|Nicht verbunden|Non connecté|No conectado|Niet verbonden
+last_sync|Last sync|Letzter Abruf|Dernière synchro|Última sincronización|Laatste ophaling
+sender|Sender|Absender|Expéditeur|Remitente|Afzender
+file|File|Datei|Fichier|Archivo|Bestand
+retry|Try again|Erneut versuchen|Réessayer|Reintentar|Opnieuw proberen
+i_done|Processed|Verarbeitet|Traité|Procesado|Verwerkt
+i_processing|Running|Läuft|En cours|En curso|Bezig
+i_duplicate|Same file again|Gleiche Datei|Même fichier|Mismo archivo|Zelfde bestand
+i_skipped|Skipped|Übersprungen|Ignoré|Omitido|Overgeslagen
+i_failed|Failed|Fehlgeschlagen|Échec|Fallido|Mislukt
+sent|Sent|Gesendet|Envoyé|Enviado|Verzonden
+delivered|Delivered|Zugestellt|Distribué|Entregado|Afgeleverd
+refresh|Check delivery|Zustellung prüfen|Vérifier la distribution|Comprobar entrega|Aflevering controleren
+sim|Try the limits|Grenzwerte testen|Tester les limites|Probar los límites|Limieten proberen
+sim_d|Try prices and quantities. Nothing is saved.|Preise und Mengen ausprobieren. Nichts wird gespeichert.|Testez prix et quantités. Rien n'est enregistré.|Pruebe precios y cantidades. No se guarda nada.|Probeer prijzen en aantallen. Er wordt niets opgeslagen.
+try|Try it|Testen|Tester|Probar|Proberen
+po_qty|PO quantity|Bestellmenge|Quantité commandée|Cantidad pedida|Bestelde hoeveelheid
+inv_qty|Invoice quantity|Rechnungsmenge|Quantité facturée|Cantidad facturada|Gefactureerde hoeveelheid
+within|within {x}|innerhalb {x}|dans la limite de {x}|dentro de {x}|binnen {x}
+over|over {x}|über {x}|au-dessus de {x}|por encima de {x}|boven {x}
+sim_pass|This would pass the price and quantity checks.|Preis- und Mengenprüfung wären bestanden.|Les contrôles de prix et de quantité seraient validés.|Superaría los controles de precio y cantidad.|Dit zou de prijs- en aantalcontroles doorstaan.
+sim_fail|This would go on hold.|Würde zurückgestellt.|Serait mise en attente.|Quedaría en espera.|Dit zou in de wacht gaan.
+both_rule|Both price limits must pass. The amount limit is per invoice line, in your reporting currency.|Beide Preisgrenzen müssen eingehalten sein. Die Betragsgrenze gilt je Position in Berichtswährung.|Les deux limites de prix doivent être respectées. La limite en montant vaut par ligne, en devise de reporting.|Deben cumplirse ambos límites. El importe máximo es por línea, en su moneda de informe.|Beide prijslimieten moeten kloppen. De bedraglimiet geldt per regel, in uw rapportagevaluta.
+version|Version|Version|Version|Versión|Versie
+versions|Past changes|Frühere Änderungen|Changements passés|Cambios anteriores|Eerdere wijzigingen
+old_kept|Earlier invoices keep the version that judged them.|Frühere Rechnungen behalten ihre Regelversion.|Les anciennes factures gardent leur version.|Las facturas anteriores conservan su versión.|Eerdere facturen behouden hun versie.
+why_change|Why are you changing this?|Warum diese Änderung?|Pourquoi ce changement ?|¿Por qué lo cambia?|Waarom deze wijziging?
+f_price_pct|Price increase allowed, %|Erlaubte Preiserhöhung, %|Hausse de prix tolérée, %|Aumento de precio permitido, %|Toegestane prijsstijging, %
+f_price_abs|Extra cost allowed per line|Erlaubte Mehrkosten je Position|Surcoût toléré par ligne|Sobrecoste permitido por línea|Toegestane meerkosten per regel
+f_qty_tolerance|Extra quantity allowed|Erlaubte Mehrmenge|Quantité en plus tolérée|Cantidad extra permitida|Toegestaan extra aantal
+f_auto_approve_limit|Automatic approval up to|Automatische Freigabe bis|Approbation automatique jusqu'à|Aprobación automática hasta|Automatisch goedkeuren tot
+f_dup_days|Look for lookalike bills within, days|Ähnliche Rechnungen innerhalb, Tage|Rechercher les doublons sous, jours|Buscar facturas parecidas en, días|Zoek gelijkende facturen binnen, dagen
+f_dup_amount_pct|Lookalike amount difference, %|Betragsabweichung bei Duplikaten, %|Écart de montant pour doublon, %|Diferencia de importe parecida, %|Bedragverschil bij gelijkenis, %
+f_po_min_score|Lowest score to pick a PO, %|Mindestwert für Bestellzuordnung, %|Score minimal pour choisir une commande, %|Puntuación mínima para elegir orden, %|Minimale score voor order, %
+f_po_min_lead|Lead over the next best PO, points|Vorsprung zur nächsten Bestellung, Punkte|Avance sur la commande suivante, points|Ventaja sobre la siguiente orden, puntos|Voorsprong op volgende order, punten
+f_sum_tolerance|Rounding allowed in totals|Erlaubte Rundung in Summen|Arrondi toléré dans les totaux|Redondeo permitido en totales|Toegestane afronding
+f_fx_max_age_days|Oldest exchange rate allowed, days|Maximales Kursalter, Tage|Âge maximal du taux, jours|Antigüedad máxima del tipo, días|Maximale leeftijd koers, dagen
+f_discount_alert_days|Warn before a discount ends, days|Skonto-Warnung vorher, Tage|Alerte avant fin d'escompte, jours|Aviso antes de vencer descuento, días|Waarschuwing voor einde korting, dagen
+f_funding_cost_pct|Yearly funding cost, %|Finanzierungskosten pro Jahr, %|Coût de financement annuel, %|Coste anual de financiación, %|Jaarlijkse financieringskosten, %
+f_due_alert_days|Remind before the due date, days|Erinnerung vor Fälligkeit, Tage|Rappel avant échéance, jours|Recordar antes del vencimiento, días|Herinnering voor vervaldatum, dagen
+f_reminder_every_days|Repeat a reminder every, days|Erinnerung wiederholen alle, Tage|Répéter le rappel tous les, jours|Repetir recordatorio cada, días|Herinnering herhalen elke, dagen
+f_default_terms|Default payment terms|Standard-Zahlungsziel|Conditions par défaut|Condiciones por defecto|Standaard betaaltermijn
+f_currencies|Accepted currencies|Zugelassene Währungen|Devises acceptées|Monedas aceptadas|Toegestane valuta
+f_fx_basis|Which exchange rate|Welcher Wechselkurs|Quel taux de change|Qué tipo de cambio|Welke wisselkoers
+o_latest|Latest reference rate|Neuester Referenzkurs|Dernier taux de référence|Último tipo de referencia|Laatste referentiekoers
+o_invoice_date|Rate on the invoice date|Kurs am Rechnungsdatum|Taux à la date de facture|Tipo en la fecha de factura|Koers op factuurdatum
+o_manual|Rates entered here|Hier eingegebene Kurse|Taux saisis ici|Tipos introducidos aquí|Hier ingevoerde koersen
+f_cross_currency|Invoice and PO in different currencies|Rechnung und Bestellung in anderer Währung|Facture et commande en devises différentes|Factura y orden en monedas distintas|Factuur en order in andere valuta
+o_review|Send to a person|An Person weiterleiten|Envoyer à une personne|Enviar a una persona|Naar een persoon
+o_convert|Convert and compare|Umrechnen und vergleichen|Convertir et comparer|Convertir y comparar|Omrekenen en vergelijken
+org_name|Organisation|Organisation|Organisation|Organización|Organisatie
+address|Address|Adresse|Adresse|Dirección|Adres
+rep_currency|Reporting currency|Berichtswährung|Devise de reporting|Moneda de informe|Rapportagevaluta
+language|Dashboard language|Sprache|Langue|Idioma|Taal
+timezone|Time zone|Zeitzone|Fuseau horaire|Zona horaria|Tijdzone
+date_format|Date format|Datumsformat|Format de date|Formato de fecha|Datumnotatie
+number_locale|Number format|Zahlenformat|Format des nombres|Formato de números|Getalnotatie
+auto|Follow the language|Wie Sprache|Selon la langue|Según el idioma|Volgens taal
+ct_manager|Manager email|E-Mail Leitung|E-mail du responsable|Correo del gerente|E-mail manager
+ct_ap|AP department email|E-Mail Buchhaltung|E-mail comptabilité fournisseurs|Correo de cuentas por pagar|E-mail crediteuren
+ct_procurement|Purchasing email|E-Mail Einkauf|E-mail achats|Correo de compras|E-mail inkoop
+ct_compliance|Compliance email|E-Mail Compliance|E-mail conformité|Correo de cumplimiento|E-mail compliance
+ct_finance|Finance control email|E-Mail Finanzkontrolle|E-mail contrôle financier|Correo de control financiero|E-mail financiële controle
+auto_notify|Send updates automatically (on hold, approved, rejected)|Updates automatisch senden (angehalten, genehmigt, abgelehnt)|Envoyer les mises à jour automatiquement (en attente, approuvée, rejetée)|Enviar avisos automáticamente (retenida, aprobada, rechazada)|Updates automatisch versturen (in de wacht, goedgekeurd, afgewezen)
+auto_inbox|Collect email automatically|E-Mails automatisch abrufen|Collecter les e-mails automatiquement|Recoger correo automáticamente|E-mail automatisch ophalen
+inbox_minutes|Collect every, minutes|Abruf alle, Minuten|Collecter toutes les, minutes|Recoger cada, minutos|Ophalen elke, minuten
+independent|Country, language, reporting currency and invoice currency are separate choices.|Land, Sprache, Berichts- und Rechnungswährung sind unabhängig.|Pays, langue, devise de reporting et devise de facture sont indépendants.|País, idioma, moneda de informe y de factura son independientes.|Land, taal, rapportage- en factuurvaluta staan los van elkaar.
+connections|Connections|Verbindungen|Connexions|Conexiones|Verbindingen
+test_it|Test|Testen|Tester|Probar|Testen
+database|Database|Datenbank|Base de données|Base de datos|Database
+db_warn|Data is stored in a temporary file here and will be lost when the server restarts. Set DATABASE_URL to keep it.|Daten liegen in einer temporären Datei und gehen beim Neustart verloren. DATABASE_URL setzen.|Les données sont dans un fichier temporaire et seront perdues au redémarrage. Définissez DATABASE_URL.|Los datos están en un archivo temporal y se perderán al reiniciar. Configure DATABASE_URL.|Gegevens staan in een tijdelijk bestand en gaan verloren bij herstart. Stel DATABASE_URL in.
+people|People|Personen|Personnes|Personas|Personen
+name|Name|Name|Nom|Nombre|Naam
+role|Role|Rolle|Rôle|Perfil|Rol
+turn_off|Turn off|Deaktivieren|Désactiver|Desactivar|Uitschakelen
+turn_on|Turn on|Aktivieren|Activer|Activar|Inschakelen
+reset|Start fresh|Neu beginnen|Repartir de zéro|Empezar de cero|Opnieuw beginnen
+reset_d|This deletes every test run, uploaded invoice, saved PDF, approval, payment, email record, added vendor, PO, person, rule and setting. The app goes back to how it was on the first day. Emails in Gmail are not touched. It cannot be undone.|Löscht alle Testläufe, hochgeladenen Rechnungen, gespeicherten PDFs, Genehmigungen, Zahlungen, E-Mail-Einträge, hinzugefügten Lieferanten, Bestellungen, Personen, Regeln und Einstellungen. Die App ist wieder wie am ersten Tag. E-Mails in Gmail bleiben. Nicht rückgängig zu machen.|Supprime tous les tests, factures importées, PDF enregistrés, approbations, paiements, traces d'e-mails, fournisseurs, commandes, personnes, règles et réglages ajoutés. L'application revient au premier jour. Les e-mails dans Gmail restent. Irréversible.|Borra todas las pruebas, facturas subidas, PDF guardados, aprobaciones, pagos, registros de correo, proveedores, pedidos, personas, reglas y ajustes añadidos. La aplicación vuelve al primer día. Los correos de Gmail no se tocan. No se puede deshacer.|Verwijdert alle testruns, geüploade facturen, bewaarde pdf's, goedkeuringen, betalingen, e-mailregels, toegevoegde leveranciers, bestellingen, personen, regels en instellingen. De app is weer zoals op de eerste dag. E-mails in Gmail blijven staan. Kan niet ongedaan worden gemaakt.
+event|Event|Ereignis|Événement|Evento|Gebeurtenis
+before|Before|Vorher|Avant|Antes|Voor
+after|After|Nachher|Après|Después|Na
+lab_d|These run on a fixed copy of the starting records, so results repeat and your real balances never change. Current policies apply.|Läuft auf einer festen Kopie der Startdaten. Ergebnisse sind wiederholbar, echte Salden bleiben unverändert. Aktuelle Regeln gelten.|Exécuté sur une copie fixe des données de départ : résultats reproductibles, soldes réels intacts. Les règles actuelles s'appliquent.|Se ejecuta sobre una copia fija de los datos iniciales: resultados repetibles y saldos reales intactos. Se aplican las políticas actuales.|Draait op een vaste kopie van de begingegevens: herhaalbaar, echte saldi blijven gelijk. Huidig beleid geldt.
+run_ticked|Run {x} selected|{x} ausgewählte starten|Lancer {x} sélectionnés|Ejecutar {x} seleccionadas|{x} geselecteerde starten
+tick_all|Select all|Alle auswählen|Tout sélectionner|Seleccionar todo|Alles selecteren
+tick_none|Clear selection|Auswahl löschen|Tout désélectionner|Quitar selección|Selectie wissen
+watch|Watch it run|Live ansehen|Voir en direct|Ver en vivo|Live bekijken
+real|Add to the register|Ins Register aufnehmen|Ajouter au registre|Añadir al registro|Aan register toevoegen
+answers|Printed values|Gedruckte Werte|Valeurs imprimées|Valores impresos|Gedrukte waarden
+expected|Expected|Erwartet|Attendu|Esperado|Verwacht
+actual|Actual|Ergebnis|Obtenu|Obtenido|Werkelijk
+not_run|Not run|Nicht gestartet|Non lancé|Sin ejecutar|Niet uitgevoerd
+values_right|{x} of {y} values read correctly|{x} von {y} Werten richtig gelesen|{x} valeurs sur {y} lues correctement|{x} de {y} valores leídos bien|{x} van {y} waarden juist gelezen
+all_tests|Download all test invoices|Alle Testrechnungen laden|Télécharger toutes les factures test|Descargar todas las facturas de prueba|Alle testfacturen downloaden
+t_digital|Normal PDF|Digitales PDF|PDF numérique|PDF digital|Digitale PDF
+t_scan|Scan|Scan|Numérisation|Escaneo|Scan
+t_ai|PDF, needs AI|PDF, benötigt KI|PDF, IA requise|PDF, requiere IA|PDF, AI nodig
+no_ai|No Gemini key is set, so scans and foreign layouts will stop with a clear message.|Kein Gemini-Schlüssel gesetzt. Scans und fremde Layouts brechen mit klarer Meldung ab.|Aucune clé Gemini : les numérisations s'arrêteront avec un message clair.|No hay clave de Gemini: los escaneos se detendrán con un mensaje claro.|Geen Gemini-sleutel: scans stoppen met een duidelijke melding.
+src_upload|Upload|Upload|Import|Subida|Upload
+src_email|Email|E-Mail|E-mail|Correo|E-mail
+src_sample|Test invoice|Testrechnung|Facture test|Factura de prueba|Testfactuur
+src_opening|Opening balance|Anfangsbestand|Solde d'ouverture|Saldo inicial|Beginbalans
+english_note|Detailed explanations are written in English.|Detaillierte Begründungen sind auf Englisch.|Les explications détaillées sont en anglais.|Las explicaciones detalladas están en inglés.|Gedetailleerde uitleg is in het Engels.
+back|Back|Zurück|Retour|Volver|Terug
+menu|Menu|Menü|Menu|Menú|Menu
+offline|The app is not answering. Trying again.|Keine Antwort der App. Neuer Versuch.|L'application ne répond pas. Nouvel essai.|La app no responde. Reintentando.|De app reageert niet. Opnieuw proberen.
+is_on|On|An|Activé|Activo|Aan
+is_off|Off|Aus|Désactivé|Inactivo|Uit
+subtotal|Subtotal|Zwischensumme|Sous-total|Subtotal|Subtotaal
+tax|Tax|Steuer|Taxe|Impuesto|Belasting
+enter_analyst|Continue as Guntej, AP analyst|Weiter als Guntej, Sachbearbeitung|Continuer comme Guntej, comptable|Continuar como Guntej, analista|Doorgaan als Guntej, crediteuren
+other_roles|Or enter as|Oder anmelden als|Ou entrer comme|O entrar como|Of ga verder als
+requests|Approvals|Genehmigungen|Approbations|Aprobaciones|Goedkeuringen
+payments|Payments|Zahlungen|Paiements|Pagos|Betalingen
+my_requests|Waiting for approval|Warten auf Genehmigung|En attente d'approbation|Pendiente de aprobación|Wacht op goedkeuring
+asked|Sent for approval|Zur Genehmigung gesendet|Envoyé pour approbation|Enviado para aprobación|Verstuurd voor goedkeuring
+ask_note|Nothing changes until a manager approves this.|Es ändert sich nichts, bis die Leitung zustimmt.|Rien ne change avant l'accord d'un responsable.|Nada cambia hasta que un gerente lo apruebe.|Er verandert niets totdat een manager akkoord geeft.
+ask_btn|Ask the manager|Leitung fragen|Demander au responsable|Pedir al gerente|Vraag de manager
+ask_approve|Ask to approve|Freigabe beantragen|Demander l'approbation|Pedir aprobación|Goedkeuring vragen
+ask_reject|Ask to reject|Ablehnung beantragen|Demander le rejet|Pedir rechazo|Afwijzing vragen
+ask_correct|Suggest a correction|Korrektur vorschlagen|Proposer une correction|Proponer corrección|Correctie voorstellen
+asked_by|Asked by|Beantragt von|Demandé par|Pedido por|Aangevraagd door
+q_waiting|Waiting|Offen|En attente|Pendiente|Wacht
+q_approved|Approved|Genehmigt|Approuvée|Aprobada|Goedgekeurd
+q_declined|Declined|Abgelehnt|Refusée|Denegada|Geweigerd
+q_cancelled|Cancelled|Zurückgezogen|Annulée|Cancelada|Ingetrokken
+decline|Decline|Ablehnen|Refuser|Denegar|Weigeren
+withdraw|Withdraw|Zurückziehen|Retirer|Retirar|Intrekken
+invoices_h|Invoices|Rechnungen|Factures|Facturas|Facturen
+n_invoices|{x} invoices|{x} Rechnungen|{x} factures|{x} facturas|{x} facturen
+overdue_note|Overdue is already counted in unpaid and partly paid.|Überfällige sind in unbezahlt und teilweise bezahlt enthalten.|Les retards sont déjà inclus dans impayées et partiellement payées.|Lo vencido ya está incluido en sin pagar y pagadas en parte.|Te laat is al meegeteld in onbetaald en deels betaald.
+pay_next|Next to pay|Als Nächstes zu zahlen|Prochains paiements|Próximos por pagar|Volgende betalingen
+see_all|See all|Alle ansehen|Tout voir|Ver todo|Alles bekijken
+attention|Needs a decision|Entscheidung nötig|Décision requise|Requiere decisión|Beslissing nodig
+practice|Practice invoices|Übungsrechnungen|Factures d'exercice|Facturas de práctica|Oefenfacturen
+practice_d|Pick one and watch it go through the checks, or tick several. Running one again replaces its last result.|Eine auswählen und zusehen oder mehrere ankreuzen. Erneutes Starten ersetzt das letzte Ergebnis.|Choisissez-en une et regardez, ou cochez-en plusieurs. La relancer remplace le dernier résultat.|Elija una y observe, o marque varias. Repetir una sustituye su último resultado.|Kies er een en kijk mee, of vink er meer aan. Opnieuw starten vervangt het laatste resultaat.
+late|Overdue only|Nur überfällige|En retard uniquement|Solo vencidas|Alleen te laat
+live_now|Checking now|Wird gerade geprüft|Contrôle en cours|Comprobando ahora|Wordt nu gecontroleerd
+live_of|{x} of {y} done|{x} von {y} fertig|{x} sur {y} terminées|{x} de {y} listas|{x} van {y} klaar
+live_done|Finished|Fertig|Terminé|Terminado|Klaar
+live_step|Step {x} of {y}|Schritt {x} von {y}|Étape {x} sur {y}|Paso {x} de {y}|Stap {x} van {y}
+pos_d|What the company ordered, how much, and the agreed price. Every invoice is checked against this list.|Was bestellt wurde, wie viel und zu welchem Preis. Jede Rechnung wird damit verglichen.|Ce que l'entreprise a commandé, en quelle quantité et à quel prix. Chaque facture est comparée à cette liste.|Lo que la empresa pidió, cuánto y a qué precio. Cada factura se compara con esta lista.|Wat is besteld, hoeveel en tegen welke prijs. Elke factuur wordt hiermee vergeleken.
+m_manager_approved|Email the manager|Leitung anschreiben|Écrire au responsable|Escribir al gerente|Manager mailen
+m_manager_rejected|Email the manager|Leitung anschreiben|Écrire au responsable|Escribir al gerente|Manager mailen
+m_vendor_approved|Email the vendor|Lieferanten anschreiben|Écrire au fournisseur|Escribir al proveedor|Leverancier mailen
+m_vendor_rejected|Email the vendor|Lieferanten anschreiben|Écrire au fournisseur|Escribir al proveedor|Leverancier mailen
+m_vendor_hold|Email the vendor|Lieferanten anschreiben|Écrire au fournisseur|Escribir al proveedor|Leverancier mailen
+mail_holds|Email this list to the manager|Liste an die Leitung senden|Envoyer la liste au responsable|Enviar la lista al gerente|Lijst naar de manager mailen
+no_vendor_mail|No vendor email here on purpose: it could warn someone behind a fraud. Call the number on file instead.|Absichtlich keine Lieferanten-E-Mail: Sie könnte Betrüger warnen. Bitte die hinterlegte Nummer anrufen.|Pas d'e-mail au fournisseur, volontairement : il pourrait alerter un fraudeur. Appelez le numéro enregistré.|Sin correo al proveedor a propósito: podría alertar a un estafador. Llame al número registrado.|Bewust geen e-mail aan de leverancier: die kan een fraudeur waarschuwen. Bel het bekende nummer.
+open_hint|Opens a ready-written email in Gmail. You can change anything there before pressing Send.|Öffnet eine fertige E-Mail in Gmail. Dort lässt sich alles ändern, bevor Sie senden.|Ouvre un e-mail prêt dans Gmail. Vous pouvez tout modifier avant d'envoyer.|Abre un correo listo en Gmail. Puede cambiarlo todo antes de enviarlo.|Opent een kant-en-klare e-mail in Gmail. U kunt alles aanpassen voordat u verzendt.
+open_page|For emails opened in Gmail, the app cannot see whether Send was pressed.|Bei in Gmail geöffneten E-Mails sieht die App nicht, ob gesendet wurde.|Pour les e-mails ouverts dans Gmail, l'application ne voit pas s'ils ont été envoyés.|En los correos abiertos en Gmail, la aplicación no ve si se enviaron.|Bij e-mails die in Gmail zijn geopend, ziet de app niet of ze verzonden zijn.
+opened_gmail|Opened in Gmail|In Gmail geöffnet|Ouvert dans Gmail|Abierto en Gmail|Geopend in Gmail
+opened_outlook|Opened in Outlook|In Outlook geöffnet|Ouvert dans Outlook|Abierto en Outlook|Geopend in Outlook
+mail_opened|Opened in Gmail. Check it and press Send|In Gmail geöffnet. Prüfen und senden|Ouvert dans Gmail. Vérifiez et envoyez|Abierto en Gmail. Revíselo y envíelo|Geopend in Gmail. Controleer en verzend
+popup|The browser blocked the new tab. Allow pop-ups for this site and try again.|Der Browser hat den neuen Tab blockiert. Pop-ups erlauben und erneut versuchen.|Le navigateur a bloqué l'onglet. Autorisez les pop-ups et réessayez.|El navegador bloqueó la pestaña. Permita ventanas emergentes e inténtelo de nuevo.|De browser blokkeerde het tabblad. Sta pop-ups toe en probeer opnieuw.
+m_ap_approved|Email the AP team|Buchhaltung anschreiben|Écrire à la comptabilité|Escribir a cuentas por pagar|Crediteuren mailen
+m_ap_rejected|Email the AP team|Buchhaltung anschreiben|Écrire à la comptabilité|Escribir a cuentas por pagar|Crediteuren mailen
+up_folder|Upload a folder|Ordner hochladen|Importer un dossier|Subir una carpeta|Map uploaden
+folder_d|Save invoices from your email into one folder, then upload it. Files already read are skipped.|Rechnungen aus E-Mails in einem Ordner speichern und hochladen. Bereits gelesene werden übersprungen.|Enregistrez les factures reçues dans un dossier, puis importez-le. Les fichiers déjà lus sont ignorés.|Guarde las facturas del correo en una carpeta y súbala. Los archivos ya leídos se omiten.|Bewaar facturen uit e-mail in één map en upload die. Al gelezen bestanden worden overgeslagen.
+folder_d2|Files already read are skipped.|Bereits gelesene Dateien werden übersprungen.|Les fichiers déjà lus sont ignorés.|Los archivos ya leídos se omiten.|Al gelezen bestanden worden overgeslagen.
+folder_done|New invoices: {x}. Already read: {y}.|Neue Rechnungen: {x}. Bereits gelesen: {y}.|Nouvelles factures : {x}. Déjà lues : {y}.|Facturas nuevas: {x}. Ya leídas: {y}.|Nieuwe facturen: {x}. Al gelezen: {y}.
+folder_max|Only the first 30 were taken.|Nur die ersten 30 wurden genommen.|Seuls les 30 premiers ont été pris.|Solo se tomaron los primeros 30.|Alleen de eerste 30 zijn genomen.
+no_pdfs|There are no PDFs in this folder.|In diesem Ordner sind keine PDFs.|Ce dossier ne contient aucun PDF.|No hay PDF en esta carpeta.|Er staan geen pdf's in deze map.
+get_mail|Get invoices from Gmail|Rechnungen aus Gmail holen|Récupérer les factures de Gmail|Traer facturas de Gmail|Facturen uit Gmail ophalen
+getting|Looking in the mailbox...|Postfach wird geprüft...|Lecture de la boîte...|Revisando el buzón...|Mailbox wordt bekeken...
+mail_from|Received by email from {x}.|Per E-Mail erhalten von {x}.|Reçue par e-mail de {x}.|Recibida por correo de {x}.|Per e-mail ontvangen van {x}.
+saved_in|Saved in {x}|Gespeichert in {x}|Enregistrée dans {x}|Guardada en {x}|Opgeslagen in {x}
+get_now|Get invoices|Rechnungen holen|Récupérer|Traer facturas|Ophalen
+to_date|To|Bis|Au|Hasta|Tot en met
+get_note|Looks at emails received on these dates, both included. Anything already taken is skipped.|Prüft E-Mails aus diesem Zeitraum, beide Tage eingeschlossen. Bereits Übernommenes wird übersprungen.|Examine les e-mails reçus entre ces dates incluses. Ce qui a déjà été pris est ignoré.|Revisa los correos recibidos entre estas fechas, ambas incluidas. Lo ya recogido se omite.|Bekijkt e-mails van deze datums, beide inbegrepen. Wat al is opgehaald wordt overgeslagen.
+mail_done|New invoices: {x}. Already taken: {y}.|Neue Rechnungen: {x}. Bereits übernommen: {y}.|Nouvelles factures : {x}. Déjà prises : {y}.|Facturas nuevas: {x}. Ya recogidas: {y}.|Nieuwe facturen: {x}. Al opgehaald: {y}.
+mail_more|There are more emails in this period, so choose fewer days.|Es gibt mehr E-Mails in diesem Zeitraum, bitte weniger Tage wählen.|Il y a plus d'e-mails sur cette période, choisissez moins de jours.|Hay más correos en este periodo, elija menos días.|Er zijn meer e-mails in deze periode, kies minder dagen.
+auto_remind|Send payment reminders automatically|Zahlungserinnerungen automatisch senden|Envoyer les rappels de paiement automatiquement|Enviar recordatorios de pago automáticamente|Betaalherinneringen automatisch versturen
+ct_admin|Administrator email|E-Mail Administration|E-mail de l'administrateur|Correo del administrador|E-mail beheerder
+auto_hint|Updates are sent automatically. To write one yourself, press a button: it opens in Gmail, where you can change anything.|Updates werden automatisch gesendet. Für eine eigene Nachricht Knopf drücken: Sie öffnet sich in Gmail und lässt sich ändern.|Les mises à jour partent automatiquement. Pour écrire vous-même, appuyez sur un bouton : l'e-mail s'ouvre dans Gmail et reste modifiable.|Los avisos se envían automáticamente. Para escribir uno, pulse un botón: se abre en Gmail y puede cambiarlo.|Updates gaan automatisch. Zelf schrijven? Druk op een knop: de e-mail opent in Gmail en is aan te passen.
+auto_page|Updates are sent automatically.|Updates werden automatisch gesendet.|Les mises à jour partent automatiquement.|Los avisos se envían automáticamente.|Updates worden automatisch verstuurd.
+auto_off|Automatic updates are off here. On a laptop they need GMAIL_ADDRESS and GMAIL_APP_PASSWORD in the .env file.|Automatische Updates sind hier aus. Auf einem Laptop brauchen sie GMAIL_ADDRESS und GMAIL_APP_PASSWORD in .env.|Les mises à jour automatiques sont désactivées ici. Sur un ordinateur, il faut GMAIL_ADDRESS et GMAIL_APP_PASSWORD dans .env.|Los avisos automáticos están desactivados aquí. En un portátil necesitan GMAIL_ADDRESS y GMAIL_APP_PASSWORD en .env.|Automatische updates staan hier uit. Op een laptop hebben ze GMAIL_ADDRESS en GMAIL_APP_PASSWORD in .env nodig.
+flagged|Flagged invoices|Markierte Rechnungen|Factures signalées|Facturas marcadas|Gemarkeerde facturen
+asked_you|Requests|Anfragen|Demandes|Solicitudes|Verzoeken
+decide|Review|Prüfen|Examiner|Revisar|Beoordelen
+flag_note|Every invoice on hold comes here for a manager or an administrator to decide.|Jede angehaltene Rechnung kommt hierher, damit Leitung oder Administration entscheidet.|Chaque facture en attente arrive ici pour qu'un responsable ou un administrateur décide.|Cada factura retenida llega aquí para que decida un gerente o un administrador.|Elke factuur in de wacht komt hier, zodat een manager of beheerder kan beslissen.
+reset_yes|Yes, delete everything|Ja, alles löschen|Oui, tout supprimer|Sí, borrar todo|Ja, alles verwijderen
+ask_admin|Ask the administrator|Administration fragen|Demander à l'administrateur|Pedir al administrador|Vraag de beheerder
+ask_note_admin|Nothing changes until the administrator approves this.|Es ändert sich nichts, bis die Administration zustimmt.|Rien ne change avant l'accord de l'administrateur.|Nada cambia hasta que el administrador lo apruebe.|Er verandert niets tot de beheerder dit goedkeurt.
+only_admin|Only an administrator can decide this|Nur die Administration kann das entscheiden|Seul un administrateur peut décider|Solo un administrador puede decidirlo|Alleen een beheerder kan dit beslissen
+saved|Saved|Gespeichert|Enregistré|Guardado|Opgeslagen
+all_vendors|All vendors|Alle Lieferanten|Tous les fournisseurs|Todos los proveedores|Alle leveranciers
+sort|Sort by|Sortieren|Trier par|Ordenar por|Sorteren op
+group|Group by|Gruppieren|Grouper par|Agrupar por|Groeperen op
+no_group|No grouping|Keine Gruppen|Sans groupe|Sin agrupar|Niet groeperen
+no_vendor|Other|Sonstige|Autres|Otros|Overig
+no_date|No date|Ohne Datum|Sans date|Sin fecha|Geen datum
+sort_new|Newest first|Neueste zuerst|Plus récentes d'abord|Más recientes|Nieuwste eerst
+sort_old|Oldest first|Älteste zuerst|Plus anciennes d'abord|Más antiguos|Oudste eerst
+sort_due|Due date|Fälligkeit|Échéance|Vencimiento|Vervaldatum
+sort_amount|Largest amount|Höchster Betrag|Montant le plus élevé|Mayor importe|Hoogste bedrag
+sort_vendor|Vendor A to Z|Lieferant A bis Z|Fournisseur de A à Z|Proveedor de A a Z|Leverancier A tot Z
+sort_urgent|Most urgent|Dringendste|Plus urgentes|Más urgentes|Meest urgent
+by_status|Status|Status|Statut|Estado|Status
+by_month|Month|Monat|Mois|Mes|Maand
+by_reason|Reason|Grund|Motif|Motivo|Reden
+by_country|Country|Land|Pays|País|Land
+last_invoice|Last invoice|Letzte Rechnung|Dernière facture|Última factura|Laatste factuur
+more_filters|More filters|Weitere Filter|Plus de filtres|Más filtros|Meer filters
+tab_company|Company|Unternehmen|Entreprise|Empresa|Bedrijf
+tab_emails|Emails|E-Mails|E-mails|Correos|E-mails
+tab_rules|Approval rules|Freigaberegeln|Règles d'approbation|Reglas de aprobación|Goedkeuringsregels
+tab_people|People|Personen|Personnes|Personas|Personen
+tab_connections|Connections|Verbindungen|Connexions|Conexiones|Verbindingen
+tab_activity|Activity|Aktivität|Activité|Actividad|Activiteit
+tab_lab|Test lab|Testlabor|Laboratoire|Laboratorio|Testlab
+tab_fresh|Start fresh|Neu beginnen|Repartir de zéro|Empezar de cero|Opnieuw beginnen
+tab_auto|What happens by itself|Was automatisch geschieht|Ce qui est automatique|Lo que ocurre solo|Wat automatisch gebeurt
+tab_who|Who gets the emails|Wer die E-Mails erhält|Qui reçoit les e-mails|Quién recibe los correos|Wie de e-mails krijgt
+display|Display|Anzeige|Affichage|Presentación|Weergave
+cur_help|Used for totals. It cannot change after invoices are booked.|Für Summen. Nach gebuchten Rechnungen nicht mehr änderbar.|Pour les totaux. Ne change plus une fois des factures saisies.|Para los totales. No cambia una vez registradas facturas.|Voor totalen. Niet te wijzigen zodra er facturen zijn.
+rules_main|Limits|Grenzwerte|Limites|Límites|Limieten
+rules_dup|Duplicates and finding the PO|Dubletten und PO-Suche|Doublons et recherche du PO|Duplicados y búsqueda del PO|Dubbele facturen en PO zoeken
+rules_cur|Currencies and exchange rates|Währungen und Kurse|Devises et taux de change|Monedas y tipos de cambio|Valuta en wisselkoersen
+rules_pay|Payment terms and reminders|Zahlungsziele und Erinnerungen|Conditions de paiement et rappels|Condiciones de pago y avisos|Betaaltermijnen en herinneringen
+cn_ai|Reads scans and unusual layouts|Liest Scans und ungewöhnliche Layouts|Lit les scans et mises en page inhabituelles|Lee escaneos y formatos poco comunes|Leest scans en ongewone opmaak
+cn_fx|Daily exchange rates|Tägliche Wechselkurse|Taux de change quotidiens|Tipos de cambio diarios|Dagelijkse wisselkoersen
+cn_email|Sends the automatic updates|Sendet automatische Updates|Envoie les mises à jour automatiques|Envía los avisos automáticos|Verstuurt automatische updates
+cn_inbox|Collects invoices from Gmail|Holt Rechnungen aus Gmail|Récupère les factures de Gmail|Recoge facturas de Gmail|Haalt facturen uit Gmail
+dark|Dark mode|Dunkler Modus|Mode sombre|Modo oscuro|Donkere modus
+made_by|Made by|Erstellt von|Créé par|Hecho por|Gemaakt door
+find_any|Find an invoice, vendor or page|Rechnung, Lieferant oder Seite suchen|Chercher une facture, un fournisseur ou une page|Buscar una factura, un proveedor o una página|Zoek een factuur, leverancier of pagina
+pulse_many|{x} invoices need a decision|{x} Rechnungen brauchen eine Entscheidung|{x} factures attendent une décision|{x} facturas necesitan una decisión|{x} facturen wachten op een besluit
+pulse_one|One invoice needs a decision|Eine Rechnung braucht eine Entscheidung|Une facture attend une décision|Una factura necesita una decisión|Eén factuur wacht op een besluit
+pulse_clear|Nothing is waiting for a decision|Nichts wartet auf eine Entscheidung|Rien n'attend de décision|Nada espera una decisión|Niets wacht op een besluit
+pulse_new|Ready for the first invoice|Bereit für die erste Rechnung|Prêt pour la première facture|Listo para la primera factura|Klaar voor de eerste factuur
+pulse_new_d|Upload a PDF, collect one from email, or run the practice invoices.|PDF hochladen, aus E-Mails holen oder die Übungsrechnungen starten.|Importez un PDF, récupérez-en un par e-mail ou lancez les factures d'essai.|Suba un PDF, recójalo del correo o ejecute las facturas de práctica.|Upload een pdf, haal er een op uit e-mail of start de oefenfacturen.
+pulse_sub|{x} checked, {y} each on average|{x} geprüft, im Schnitt je {y}|{x} contrôlées, {y} chacune en moyenne|{x} comprobadas, {y} de media cada una|{x} gecontroleerd, gemiddeld {y} per stuk
+early_h|Save up to {x} by paying early|Bis zu {x} sparen durch frühe Zahlung|Économisez jusqu'à {x} en payant tôt|Ahorre hasta {x} pagando antes|Bespaar tot {x} door eerder te betalen
+save_x|Save {x}|{x} sparen|Économisez {x}|Ahorre {x}|Bespaar {x}
+pay_x_by|Pay {x} by {y}|{x} zahlen bis {y}|Payez {x} avant le {y}|Pague {x} antes del {y}|Betaal {x} uiterlijk {y}
+days_left|{x} days left|Noch {x} Tage|{x} jours restants|Quedan {x} días|Nog {x} dagen
+day_left|{x} day left|Noch {x} Tag|{x} jour restant|Queda {x} día|Nog {x} dag
+deal_yes|Worth about {x}% a year|Entspricht etwa {x}% im Jahr|Équivaut à environ {x}% par an|Equivale a un {x}% anual|Ongeveer {x}% per jaar waard
+deal_no|Only {x}% a year, below your funding cost|Nur {x}% im Jahr, unter Ihren Finanzierungskosten|Seulement {x}% par an, sous votre coût de financement|Solo un {x}% anual, menos que su coste de financiación|Slechts {x}% per jaar, onder uw financieringskosten
