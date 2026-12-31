@@ -792,14 +792,15 @@ def check(what: str, request: Request, u=Depends(admin)):
             if not inbox.ready(): bad("No mailbox is set up.")
             inbox.connect().logout(); m = "The mailbox accepted the sign-in"
         elif what == "email":
-            if not mailer.provider(): bad("Email is not set up. Add GMAIL_ADDRESS and GMAIL_APP_PASSWORD to the .env file.")
+            if not mailer.provider(): bad("Email is not set up. On a laptop, add GMAIL_ADDRESS and GMAIL_APP_PASSWORD. Online, add MAIL_SCRIPT_URL and MAIL_SCRIPT_KEY.")
             to = mailer.demo_inbox() or next(iter(mailer.allowed()), None) or mailer.account()
             try: mailer.transmit(dict(to=[to], subject="InvoSync test message", text="If you can read this, email is working.")); m = f"A test message was accepted for {mask(to)}. Check that inbox, and the spam folder"
             except mailer.smtplib.SMTPAuthenticationError: bad("Gmail refused the sign-in. Check GMAIL_ADDRESS and GMAIL_APP_PASSWORD.", 502)
             except mailer.urllib.error.HTTPError as e:
                 try: why = json.loads(e.read()).get("message")
                 except Exception: why = None
-                bad(why or f"Resend answered with code {e.code}.", 502)
+                bad(why or f"The email service answered with code {e.code}.", 502)
+            except ValueError as e: bad(str(e), 502)
         else: bad("Not found.", 404)
     except HTTPException: raise
     except Exception as e: bad(inbox.why(e) if what == "inbox" else reader.why(e) if what == "ai" else f"No answer ({type(e).__name__}).", 502)

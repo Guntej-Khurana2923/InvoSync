@@ -1,6 +1,7 @@
 """Outgoing email. Messages are saved first and sent after, so nothing is lost if the app restarts, and nothing goes twice.
 
-Automatic updates go through Gmail with an app password. Free hosting blocks the port Gmail needs, so online a Resend key can be used instead.
+Automatic updates go through Gmail with an app password. Free hosting blocks the port Gmail needs, so online a small Google script in the
+same Gmail account sends them instead (google_script/send_alerts.gs). A Resend key works too.
 Messages a person writes are opened ready-made in Gmail, and that person presses Send.
 
 The people in the demo are invented and their addresses end in .example. A message to one of them goes to the test account that plays that part.
@@ -22,7 +23,9 @@ def allowed(): return [a.strip().lower() for a in os.environ.get("EMAIL_ALLOWLIS
 def demo_inbox(): return os.environ.get("EMAIL_DEMO_INBOX", "").strip()
 def account(): return os.environ.get("GMAIL_ADDRESS", "").strip()
 def app_password(): return os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "")
-def provider(): return "Resend" if key() else "Gmail" if account() and app_password() and not os.environ.get("RENDER") else ""
+def script(): return os.environ.get("MAIL_SCRIPT_URL", "").strip(), "".join(os.environ.get("MAIL_SCRIPT_KEY", "").split())
+def by_script(): return all(script())
+def provider(): return "Resend" if key() else "Gmail" if by_script() or account() and app_password() and not os.environ.get("RENDER") else ""
 contacts = lambda: {}   # main.py fills this in
 PLAYS = dict(manager="MANAGER_GMAIL", admin="ADMIN_GMAIL")
 def deliver(kind, to):
@@ -105,7 +108,22 @@ def gmail_send(e):
     m = EmailMessage(); m["From"] = formataddr(("InvoSync", account())); m["To"] = ", ".join(e["to"]); m["Subject"] = " ".join(e["subject"].split()); m["Auto-Submitted"] = "auto-generated"; m.set_content(e["text"])
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=25, context=ssl.create_default_context()) as s: s.login(account(), app_password()); s.send_message(m)
     return {}
-def transmit(e, extra=None): return call(API, dict(e, **{"from": sender()}), extra) if key() else gmail_send(e)
+def script_send(e, id=""):
+    """Asks the Google script in our own Gmail account to send it. The id stops a repeat from being sent twice."""
+    url, k = script()
+    if not re.match(r"https://script\.google\.com/.+/exec$", url): raise ValueError("MAIL_SCRIPT_URL should start with https://script.google.com/ and end with /exec.")
+    req = urllib.request.Request(url, json.dumps(dict(key=k, to=e["to"], subject=" ".join(e["subject"].split()), text=e["text"], id=id)).encode(), {"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r: a = json.loads(r.read())
+    except (json.JSONDecodeError, UnicodeDecodeError): raise ValueError("The Google script did not answer properly. Deploy it again with access set to Anyone.")
+    except urllib.error.HTTPError as x:
+        if x.code in (401, 403, 404): raise ValueError(f"Google did not allow the call, code {x.code}. Check MAIL_SCRIPT_URL, and that access is set to Anyone.")
+        raise
+    if not a.get("ok"): raise ValueError(str(a.get("error") or "The Google script could not send it.")[:200])
+    return {}
+def transmit(e, extra=None):
+    if key(): return call(API, dict(e, **{"from": sender()}), extra)
+    return script_send(e, (extra or {}).get("Idempotency-Key", "")) if by_script() else gmail_send(e)
 def opened(run, kind, to, subject, body, by, via):
     """Notes that a message was opened in someone's own mail. We can't see whether they pressed Send, so it is never called sent."""
     return db.q("INSERT INTO outbox(key, run, kind, recipient, subject, body, status, created, by_user) VALUES(?,?,?,?,?,?,?,?,?) RETURNING id", "open:" + secrets.token_hex(8), run, kind, to, subject[:200], body[:8000], "opened_" + via, now(), by)[0]["id"]
