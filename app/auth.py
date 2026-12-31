@@ -9,6 +9,7 @@ HOURS = 12
 DEMO = [("analyst@demo", "Guntej", "analyst"), ("manager@demo", "Rohan", "manager"), ("admin@demo", "Meera", "admin")]
 ONLINE = bool(os.environ.get("RENDER") or os.environ.get("PUBLIC_SITE"))   # Render sets RENDER by itself
 SECRET = {"manager": os.environ.get("MANAGER_PASSWORD", ""), "admin": os.environ.get("ADMIN_PASSWORD", "")}
+OPEN = {x.strip().lower() for x in os.environ.get("OPEN_ROLES", "").split(",")}   # roles that need no password, even online
 
 def scramble(pw, salt=None):
     salt = salt or secrets.token_hex(16); return salt + "$" + hashlib.scrypt(pw.encode(), salt=bytes.fromhex(salt), n=2**14, r=8, p=1).hex()
@@ -17,8 +18,8 @@ def seed_users():
     for e, n, r in DEMO: db.q("INSERT INTO users(email, name, role, pw, active) VALUES(?,?,?,NULL,1) ON CONFLICT(email) DO UPDATE SET name=excluded.name", e, n, r)
 
 def one_click(role):
-    """The analyst can always enter with one click. Managers and administrators can too on a laptop, but online they need a password."""
-    return role == "analyst" or not (ONLINE or SECRET.get(role))
+    """The analyst can always enter with one click. Managers and administrators can too on a laptop, but online they need a password, unless OPEN_ROLES names them."""
+    return role == "analyst" or role in OPEN or not (ONLINE or SECRET.get(role))
 
 def sign_in(email, pw):
     u = db.one("SELECT * FROM users WHERE email=? AND active=1", (email or "").strip().lower()); demo = u and u["email"] in {d[0] for d in DEMO}
